@@ -138,8 +138,6 @@ This project reflects real-world AI integration and follows best practices suita
 
 ## Author
 
-*Bellary Abubakar (abubakarmr)*
-
-*Gaddam Charan kumar Reddy*
+*Deepika Mukku*
 
 Internship Project – AI & Cloud Application Development
