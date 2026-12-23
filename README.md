@@ -68,7 +68,7 @@ TransLingua/
 
 ### 1️. Clone the repository
 ```bash
-git clone https://github.com/abubakarmr/TransLingua.git
+git clone (https://github.com/deepikamukku83/TransLingua).git
 ```
 2. Create virtual environment (one time)
 ```bash
@@ -112,7 +112,7 @@ Generated translated output
 You can access the deployed application here:
 
 🔗 https://translingua-fwy6updl26wgchz89mqnna.streamlit.app
-he TransLingua AI-Powered Language Translator is deployed and accessible online.
+The TransLingua AI-Powered Language Translator is deployed and accessible online.
 ## Security Practices
 
 API keys are stored securely using environment variables
