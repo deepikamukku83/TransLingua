@@ -68,7 +68,7 @@ TransLingua/
 
 ### 1️. Clone the repository
 ```bash
-git clone (https://github.com/deepikamukku83/TransLingua).git
+git clone https://github.com/deepikamukku83/TransLingua.git
 ```
 2. Create virtual environment (one time)
 ```bash
